@@ -31,6 +31,7 @@ if TYPE_CHECKING or DIFFUSERS_SLOW_IMPORT:
         from .pipeline_stable_diffusion_3 import StableDiffusion3Pipeline
         from .pipeline_stable_diffusion_3_seg import StableDiffusion3SegPipeline
         from .pipeline_stable_diffusion_3_sag import StableDiffusion3SagPipeline
+        from .pipeline_stable_diffusion_3_pag import StableDiffusion3PagPipeline
         from .pipeline_stable_diffusion_3_img2img import StableDiffusion3Img2ImgPipeline
         from .pipeline_stable_diffusion_3_inpaint import StableDiffusion3InpaintPipeline
 
